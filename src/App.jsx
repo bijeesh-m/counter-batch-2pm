@@ -1,14 +1,23 @@
-import React from 'react'
-import Counter from './components/Counter'
-import Users from './components/Users'
+
 import Products from './components/Products'
+import { Route, Routes } from 'react-router-dom'
+import Users from './components/Users'
+import Login from './pages/Login'
 
 const App = () => {
   return (
     <div>
-        {/* <Counter/> */}
-        {/* <Users/> */}
-        <Products/>
+
+      <Routes>
+        <Route path='/home' element={<Products />} />
+        <Route path='/products' element={<Products />} />
+        <Route path='/products' element={<Products />} />
+        <Route path='/users' element={<Users />} />
+        <Route path='/login' element={<Login />} />
+      </Routes>
+      {/* <Counter/> */}
+      {/* <Users/> */}
+      {/* <Products/> */}
     </div>
   )
 }

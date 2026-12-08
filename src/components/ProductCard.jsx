@@ -3,6 +3,10 @@ import React from 'react'
 import hero from "../assets/hero.png"
 
 const ProductCard = ({product}) => {
+
+  
+  console.log(product);
+  
   return (
     <div className=' border flex flex-col justify-center items-center p-5 gap-2'>
         <img src={product.thumbnail} alt="product-image" />
